@@ -1,3 +1,3 @@
 ## Quick Setup
 
-- [CentOS 7](./setup_centos7)
+- [CentOS 7](./CentOS-7)
