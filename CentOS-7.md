@@ -13,5 +13,6 @@ systemctl start docker
 systemctl enable docker.service
 
 docker pull ggicci/shadowsocks
+# replace `<pass>` next line with your own password
 docker run -d -p 8388:8388 ggicci/shadowsocks -s 0.0.0.0 -p 8388 -m aes-256-cfb -k <pass>
 ```
